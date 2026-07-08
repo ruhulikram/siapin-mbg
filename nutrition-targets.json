@@ -1,0 +1,124 @@
+{
+  "version": "1.0.0",
+  "description": "Target gizi per kelompok usia untuk satu kali Makan Bergizi Gratis (MBG). Dihitung sebagai ~30% dari AKG harian sesuai Permenkes No. 28 Tahun 2019.",
+  "notes": [
+    "Nilai 'min' dan 'max' adalah rentang aman (90%-130% dari target ideal).",
+    "Target ideal adalah nilai tengah yang disarankan ahli gizi sekolah.",
+    "Gunakan field 'target' untuk progress bar 100%."
+  ],
+  "groups": [
+    {
+      "id": "sd_putri_7_9",
+      "label": "SD Putri (7-9 tahun)",
+      "akg_harian_kcal": 1650,
+      "targets": {
+        "calories": { "target": 495, "min": 446, "max": 644 },
+        "protein":  { "target": 16.5,"min": 14.9,"max": 21.5 },
+        "fat":      { "target": 16.5,"min": 14.9,"max": 21.5 },
+        "carbs":    { "target": 75,  "min": 68,  "max": 98  },
+        "fiber":    { "target": 7,   "min": 5,   "max": 12  },
+        "sodium":   { "target": 600, "min": 0,   "max": 1500}
+      }
+    },
+    {
+      "id": "sd_putra_7_9",
+      "label": "SD Putra (7-9 tahun)",
+      "akg_harian_kcal": 1800,
+      "targets": {
+        "calories": { "target": 540, "min": 486, "max": 702 },
+        "protein":  { "target": 16.5,"min": 14.9,"max": 21.5 },
+        "fat":      { "target": 16.5,"min": 14.9,"max": 21.5 },
+        "carbs":    { "target": 75,  "min": 68,  "max": 98  },
+        "fiber":    { "target": 7,   "min": 5,   "max": 12  },
+        "sodium":   { "target": 600, "min": 0,   "max": 1500}
+      }
+    },
+    {
+      "id": "sd_putri_10_12",
+      "label": "SD Putri (10-12 tahun)",
+      "akg_harian_kcal": 2000,
+      "targets": {
+        "calories": { "target": 600, "min": 540, "max": 780 },
+        "protein":  { "target": 21,  "min": 19,  "max": 27  },
+        "fat":      { "target": 18,  "min": 16,  "max": 23  },
+        "carbs":    { "target": 90,  "min": 81,  "max": 117 },
+        "fiber":    { "target": 8,   "min": 6,   "max": 13  },
+        "sodium":   { "target": 700, "min": 0,   "max": 1500}
+      }
+    },
+    {
+      "id": "sd_putra_10_12",
+      "label": "SD Putra (10-12 tahun)",
+      "akg_harian_kcal": 2050,
+      "targets": {
+        "calories": { "target": 615, "min": 554, "max": 800 },
+        "protein":  { "target": 21,  "min": 19,  "max": 27  },
+        "fat":      { "target": 18,  "min": 16,  "max": 23  },
+        "carbs":    { "target": 90,  "min": 81,  "max": 117 },
+        "fiber":    { "target": 8,   "min": 6,   "max": 13  },
+        "sodium":   { "target": 700, "min": 0,   "max": 1500}
+      }
+    },
+    {
+      "id": "smp_putri_13_15",
+      "label": "SMP Putri (13-15 tahun)",
+      "akg_harian_kcal": 2050,
+      "targets": {
+        "calories": { "target": 615, "min": 554, "max": 800 },
+        "protein":  { "target": 24,  "min": 22,  "max": 31  },
+        "fat":      { "target": 21,  "min": 19,  "max": 27  },
+        "carbs":    { "target": 90,  "min": 81,  "max": 117 },
+        "fiber":    { "target": 9,   "min": 7,   "max": 14  },
+        "sodium":   { "target": 800, "min": 0,   "max": 1800}
+      }
+    },
+    {
+      "id": "smp_putra_13_15",
+      "label": "SMP Putra (13-15 tahun)",
+      "akg_harian_kcal": 2400,
+      "targets": {
+        "calories": { "target": 720, "min": 648, "max": 936 },
+        "protein":  { "target": 24,  "min": 22,  "max": 31  },
+        "fat":      { "target": 24,  "min": 22,  "max": 31  },
+        "carbs":    { "target": 105, "min": 95,  "max": 137 },
+        "fiber":    { "target": 9,   "min": 7,   "max": 14  },
+        "sodium":   { "target": 800, "min": 0,   "max": 1800}
+      }
+    },
+    {
+      "id": "sma_putri_16_18",
+      "label": "SMA Putri (16-18 tahun)",
+      "akg_harian_kcal": 2150,
+      "targets": {
+        "calories": { "target": 645, "min": 581, "max": 839 },
+        "protein":  { "target": 22.5,"min": 20.3,"max": 29  },
+        "fat":      { "target": 22.5,"min": 20.3,"max": 29  },
+        "carbs":    { "target": 90,  "min": 81,  "max": 117 },
+        "fiber":    { "target": 9,   "min": 7,   "max": 14  },
+        "sodium":   { "target": 800, "min": 0,   "max": 1800}
+      }
+    },
+    {
+      "id": "sma_putra_16_18",
+      "label": "SMA Putra (16-18 tahun)",
+      "akg_harian_kcal": 2650,
+      "targets": {
+        "calories": { "target": 795, "min": 716, "max": 1034},
+        "protein":  { "target": 25.5,"min": 23,  "max": 33  },
+        "fat":      { "target": 25.5,"min": 23,  "max": 33  },
+        "carbs":    { "target": 120, "min": 108, "max": 156 },
+        "fiber":    { "target": 11,  "min": 8,   "max": 16  },
+        "sodium":   { "target": 800, "min": 0,   "max": 1800}
+      }
+    }
+  ],
+  "default_group_id": "sd_putra_10_12",
+  "status_thresholds": {
+    "description": "Persentase aktual / target dipakai untuk mewarnai progress bar",
+    "kurang":          { "min_pct": 0,   "max_pct": 50,  "color": "#94A3B8", "label": "Kurang"          },
+    "mendekati":       { "min_pct": 50,  "max_pct": 90,  "color": "#F59E0B", "label": "Mendekati"       },
+    "tepat":           { "min_pct": 90,  "max_pct": 110, "color": "#16A34A", "label": "Tepat"           },
+    "berlebih":        { "min_pct": 110, "max_pct": 130, "color": "#F97316", "label": "Berlebih"        },
+    "sangat_berlebih": { "min_pct": 130, "max_pct": 999, "color": "#DC2626", "label": "Sangat Berlebih" }
+  }
+}

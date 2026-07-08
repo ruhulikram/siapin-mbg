@@ -1,0 +1,236 @@
+{
+  "version": "1.0.0",
+  "description": "10 preset racikan MBG seimbang sebagai inspirasi & onboarding user. Total gizi sudah dihitung & memenuhi syarat 'canSave' (min 1 karbo + 1 protein + 1 sayur, kalori >= 50% target SD-Putra).",
+  "presets": [
+    {
+      "id": "preset_001",
+      "name": "MBG Klasik Indonesia",
+      "description": "Menu paling familiar di lidah anak Indonesia: nasi, ayam goreng, sayur kangkung, tempe, dan pisang.",
+      "tagline": "Lengkap, hangat, bersahabat di kantong.",
+      "target_group": "sd_putra",
+      "items": [
+        "lk_001",
+        "lk_021",
+        "lk_066",
+        "lk_040",
+        "lk_086"
+      ],
+      "total_nutrition": {
+        "calories": 737,
+        "protein": 36.1,
+        "fat": 30.2,
+        "carbs": 80.0,
+        "fiber": 7.3,
+        "sodium": 972
+      },
+      "total_price": 20500
+    },
+    {
+      "id": "preset_002",
+      "name": "MBG Padang Ringan",
+      "description": "Sentuhan Padang: rendang sapi, telur balado, sayur asem, ditemani pisang segar.",
+      "tagline": "Kaya rempah, kaya protein hewani.",
+      "target_group": "smp_putra",
+      "items": [
+        "lk_001",
+        "lk_026",
+        "lk_038",
+        "lk_062",
+        "lk_086"
+      ],
+      "total_nutrition": {
+        "calories": 694,
+        "protein": 37.1,
+        "fat": 24.7,
+        "carbs": 84.0,
+        "fiber": 8.0,
+        "sodium": 1242
+      },
+      "total_price": 32000
+    },
+    {
+      "id": "preset_003",
+      "name": "MBG Sunda Sehat",
+      "description": "Nasi merah, ikan nila bakar, karedok, dan tahu bacem — sederhana tapi padat gizi.",
+      "tagline": "Tinggi serat, rendah lemak jenuh.",
+      "target_group": "sd_putri",
+      "items": [
+        "lk_002",
+        "lk_033",
+        "lk_074",
+        "lk_046",
+        "lk_093"
+      ],
+      "total_nutrition": {
+        "calories": 698,
+        "protein": 48.8,
+        "fat": 24.2,
+        "carbs": 77.0,
+        "fiber": 11.9,
+        "sodium": 1046
+      },
+      "total_price": 29000
+    },
+    {
+      "id": "preset_004",
+      "name": "MBG Jawa Timur",
+      "description": "Ayam bakar bumbu kecap, pecel sayur khas Madiun, dan tempe bacem.",
+      "tagline": "Manis-gurih khas Jawa Timur.",
+      "target_group": "sd_putra",
+      "items": [
+        "lk_001",
+        "lk_022",
+        "lk_075",
+        "lk_043",
+        "lk_087"
+      ],
+      "total_nutrition": {
+        "calories": 898,
+        "protein": 54.4,
+        "fat": 34.7,
+        "carbs": 98.0,
+        "fiber": 12.8,
+        "sodium": 1243
+      },
+      "total_price": 31500
+    },
+    {
+      "id": "preset_005",
+      "name": "MBG Pesisir",
+      "description": "Ikan tongkol balado kaya omega-3, sayur bayam bening, tahu goreng renyah.",
+      "tagline": "Otak pintar berkat ikan laut.",
+      "target_group": "sd_putri",
+      "items": [
+        "lk_001",
+        "lk_034",
+        "lk_061",
+        "lk_044",
+        "lk_091"
+      ],
+      "total_nutrition": {
+        "calories": 560,
+        "protein": 40.2,
+        "fat": 15.2,
+        "carbs": 68.0,
+        "fiber": 4.9,
+        "sodium": 863
+      },
+      "total_price": 19500
+    },
+    {
+      "id": "preset_006",
+      "name": "MBG Mediterania",
+      "description": "Nasi merah, salmon panggang, caesar salad, telur rebus, dan anggur segar.",
+      "tagline": "Cita rasa global, ramah anak.",
+      "target_group": "smp_putra",
+      "items": [
+        "lk_002",
+        "lk_063",
+        "lk_077",
+        "lk_039",
+        "lk_090"
+      ],
+      "total_nutrition": {
+        "calories": 587,
+        "protein": 20.5,
+        "fat": 25.5,
+        "carbs": 71.6,
+        "fiber": 8.8,
+        "sodium": 998
+      },
+      "total_price": 41000
+    },
+    {
+      "id": "preset_007",
+      "name": "MBG Jepang Sehat",
+      "description": "Chicken katsu, nasi putih, tumis buncis, tempe goreng, ditutup kiwi.",
+      "tagline": "Renyah-segar gaya Jepang.",
+      "target_group": "smp_putri",
+      "items": [
+        "lk_001",
+        "lk_060",
+        "lk_067",
+        "lk_040",
+        "lk_097"
+      ],
+      "total_nutrition": {
+        "calories": 752,
+        "protein": 38.9,
+        "fat": 29.8,
+        "carbs": 82.0,
+        "fiber": 8.9,
+        "sodium": 943
+      },
+      "total_price": 36000
+    },
+    {
+      "id": "preset_008",
+      "name": "MBG Tinggi Protein",
+      "description": "Untuk anak aktif: nasi merah, ayam bakar, telur rebus, brokoli kukus, pisang.",
+      "tagline": "Bahan bakar otot & otak yang seimbang.",
+      "target_group": "smp_putra",
+      "items": [
+        "lk_002",
+        "lk_022",
+        "lk_039",
+        "lk_070",
+        "lk_086"
+      ],
+      "total_nutrition": {
+        "calories": 587,
+        "protein": 41.7,
+        "fat": 19.0,
+        "carbs": 66.6,
+        "fiber": 8.6,
+        "sodium": 510
+      },
+      "total_price": 27000
+    },
+    {
+      "id": "preset_009",
+      "name": "MBG Anak SD",
+      "description": "Menu favorit anak SD: nasi, nugget, sayur sop, tempe, jeruk.",
+      "tagline": "Disukai anak, disetujui orangtua.",
+      "target_group": "sd_putra",
+      "items": [
+        "lk_001",
+        "lk_054",
+        "lk_064",
+        "lk_040",
+        "lk_088"
+      ],
+      "total_nutrition": {
+        "calories": 687,
+        "protein": 30.2,
+        "fat": 23.6,
+        "carbs": 88.0,
+        "fiber": 8.8,
+        "sodium": 1211
+      },
+      "total_price": 21000
+    },
+    {
+      "id": "preset_010",
+      "name": "MBG Vegetarian",
+      "description": "Nabati penuh: nasi merah, tahu bacem, tempe goreng, gado-gado, pepaya.",
+      "tagline": "Tanpa daging, tetap lengkap gizi.",
+      "target_group": "sd_putri",
+      "items": [
+        "lk_002",
+        "lk_046",
+        "lk_040",
+        "lk_073",
+        "lk_093"
+      ],
+      "total_nutrition": {
+        "calories": 762,
+        "protein": 32.8,
+        "fat": 32.7,
+        "carbs": 87.0,
+        "fiber": 13.4,
+        "sodium": 1006
+      },
+      "total_price": 23000
+    }
+  ]
+}
